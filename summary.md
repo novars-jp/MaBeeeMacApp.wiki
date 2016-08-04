@@ -12,9 +12,7 @@ http://localhost:11111/
 
 ### Status
 
-```
-200
-```
+- 200
 
 ### Body
 
