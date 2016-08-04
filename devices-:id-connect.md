@@ -1,6 +1,6 @@
 # /devices/:id/connect
 
-MaBeeeに接続します。
+デバイスに接続します。
 
 
 ## リクエスト
