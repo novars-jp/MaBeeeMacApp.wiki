@@ -15,7 +15,7 @@ http://localhost:11111/devices/1
 ### Status
 
 - 200
-
+  - 正常
 - 404
   - デバイスIDに対応するデバイスが存在しない、もしくは電波がつながりません。
 
@@ -44,5 +44,5 @@ http://localhost:11111/devices/1
     - 接続していません。
   - connecting
     - 接続しようとしています。
-  - connected";
+  - connected
     - 接続しています。
