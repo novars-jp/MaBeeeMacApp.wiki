@@ -1,5 +1,6 @@
 # /devices/:id
 
+MaBeeeの情報を返します。
 
 ## リクエスト
 
