@@ -32,4 +32,8 @@ http://localhost:11111/
 }
 ```
 
-- /scanなどの結果がマージされたレスポンスになります。各要素の詳細については以降にあるそれぞれのAPIを参照してください。
+- 各パラメータの詳細はリンク先を参照してください。
+ - [state](https://github.com/novars-jp/MaBeeeMacApp/wiki/-state)
+　　- [scan](https://github.com/novars-jp/MaBeeeMacApp/wiki/-scan)
+ - [devices](https://github.com/novars-jp/MaBeeeMacApp/wiki/-devices)
+ 
