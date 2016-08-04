@@ -8,6 +8,8 @@
 http://localhost:11111/scan
 ```
 
+## レスポンス
+
 ### Status
 
 - 200
