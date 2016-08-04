@@ -1,6 +1,7 @@
 # /devices/:id
 
-##　リクエスト
+
+## リクエスト
 
 ```
 http://localhost:11111/devices/1
