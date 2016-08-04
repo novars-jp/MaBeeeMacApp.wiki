@@ -5,7 +5,7 @@
 ## リクエスト
 
 ```
-http://localhost:11111/
+http://localhost:11111/devices
 ```
 
 ## レスポンス
@@ -36,3 +36,9 @@ http://localhost:11111/
     ]
 }
 ```
+
+- id
+- name
+- pwm_duty
+- rssi
+- state
