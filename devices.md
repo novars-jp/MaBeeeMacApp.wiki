@@ -37,8 +37,4 @@ http://localhost:11111/devices
 }
 ```
 
-- id
-- name
-- pwm_duty
-- rssi
-- state
+各パラメータの値については、[/devices/:id](http://github.com/novars-jp/MaBeeeMacApp/wiki/-devices-:id)を参照してください。
