@@ -39,7 +39,6 @@ http://localhost:11111/devices/1
 - rssi
   - 電波の受信感度
 - state
-  - デバイスの接続状態
   - disconnected
     - 接続していません。
   - connecting
