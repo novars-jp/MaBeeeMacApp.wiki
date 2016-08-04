@@ -33,7 +33,10 @@ http://localhost:11111/
 ```
 
 - 各パラメータの詳細はリンク先を参照してください。
+
  - [state](https://github.com/novars-jp/MaBeeeMacApp/wiki/-state)
+
 　　- [scan](https://github.com/novars-jp/MaBeeeMacApp/wiki/-scan)
+
  - [devices](https://github.com/novars-jp/MaBeeeMacApp/wiki/-devices)
  
