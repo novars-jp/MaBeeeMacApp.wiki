@@ -37,4 +37,4 @@ http://localhost:11111/devices
 }
 ```
 
-各パラメータの値については、[/devices/:id](http://github.com/novars-jp/MaBeeeMacApp/wiki/-devices-:id)を参照してください。
+各パラメータの値については、[/devices/:id](http://github.com/novars-jp/MaBeeeMacApp/wiki/devices-:id)を参照してください。
