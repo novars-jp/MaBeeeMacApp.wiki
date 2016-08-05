@@ -12,7 +12,7 @@ http://localhost:11111/devices/1/set?pwm_duty=100
   - デバイスのIDを指定します。
 
 - ?pwm_duty=100
-  - MaBeeeの出力を0〜１００で指定します。
+  - MaBeeeの出力を0〜100で指定します。
 
 
 ## レスポンス
