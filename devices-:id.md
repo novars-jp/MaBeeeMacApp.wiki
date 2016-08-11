@@ -38,8 +38,10 @@ http://localhost:11111/devices/1
   - デバイスの名前
 - pwm_duty
   - 出力の値 （０〜１００)
+  - スキャン中は出力されません
 - rssi
   - 電波の受信感度
+  - スキャン中のみ出力されます
 - state
   - disconnected
     - 接続していません。
