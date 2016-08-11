@@ -22,7 +22,6 @@ http://localhost:11111/
         {
             "id": 1,
             "name": "MaBeee002234",
-            "pwm_duty": 0,
             "rssi": -74,
             "state": "disconnected"
         }
