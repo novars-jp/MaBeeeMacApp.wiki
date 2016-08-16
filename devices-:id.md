@@ -24,11 +24,14 @@ http://localhost:11111/devices/1
 
 ```json
 {
-    "id": 1, 
-    "name": "MaBeee", 
-    "pwm_duty": 0, 
-    "rssi": -64, 
-    "state": "disconnected"
+    "battery_voltage": 0,
+    "battery_voltage_updated_at": "2016-08-16T02:49:55.494Z",
+    "id": 1,
+    "name": "MaBeee002234",
+    "pwm_duty": 0,
+    "rssi": -74,
+    "rssi_updated_at": "2016-08-16T02:52:04.696Z",
+    "state": "Disconnected"
 }
 ```
 
@@ -38,15 +41,19 @@ http://localhost:11111/devices/1
   - デバイスの名前
 - pwm_duty
   - 出力の値 （０〜１００)
-  - スキャン中は出力されません
 - rssi
   - 電波の受信感度
-  - スキャン中のみ出力されます
+- rssi_updated_at
+  - rssiの更新時間
+- battery_voltage
+  - 電池電圧
+- battery_voltage_updated_at
+  - battery_voltageの更新時間
 - state
-  - disconnected
+  - Disconnected
     - 接続していません。
-  - connecting
+  - Connecting
     - 接続を開始しています。
     - 一時的に切断しています。
-  - connected
+  - Connected
     - 接続しています。
