@@ -24,13 +24,13 @@ http://localhost:11111/devices/1
 
 ```json
 {
-    "battery_voltage": 0,
-    "battery_voltage_updated_at": "2016-08-16T02:49:55.494Z",
     "id": 1,
     "name": "MaBeee002234",
     "pwm_duty": 0,
     "rssi": -74,
     "rssi_updated_at": "2016-08-16T02:52:04.696Z",
+    "battery_voltage": 0,
+    "battery_voltage_updated_at": "2016-08-16T02:49:55.494Z",
     "state": "Disconnected"
 }
 ```
