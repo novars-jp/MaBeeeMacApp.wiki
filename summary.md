@@ -20,10 +20,14 @@ http://localhost:11111/
 {
     "devices": [
         {
-            "id": 1,
-            "name": "MaBeee002234",
-            "rssi": -74,
-            "state": "disconnected"
+            "battery_voltage": 0, 
+            "battery_voltage_updated_at": "2016-08-16T02:49:55.494Z", 
+            "id": 1, 
+            "name": "MaBeee002234", 
+            "pwm_duty": 0, 
+            "rssi": -75, 
+            "rssi_updated_at": "2016-08-16T02:49:58.647Z", 
+            "state": "Disconnected"
         }
     ],
     "scan": true,
