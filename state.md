@@ -29,7 +29,7 @@ http://localhost:11111/scan/stop
 - Unsupported
   - MacでBluetooth Low Energyがサポートされていません。
 - Unauthorized
-  - Macで此のアプリに対してBluetoothの使用が許可されていません。
+  - Macでこのアプリに対してBluetoothの使用が許可されていません。
 - PoweredOff
   - Bluetoothがオフになっています。
 - PoweredOn
