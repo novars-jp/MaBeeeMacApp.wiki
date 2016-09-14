@@ -5,7 +5,7 @@ CoreBluetoothのCBCentralManagerStateを返します。簡単にいうとMacのB
 ## リクエスト
 
 ```
-http://localhost:11111/scan/stop
+http://localhost:11111/state
 ```
 
 ## レスポンス
